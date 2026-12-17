@@ -1,4 +1,4 @@
-FROM node:22.24.0-alpine3.24 AS builder
+FROM --platform=$BUILDPLATFORM node:22.24.0-alpine3.24 AS builder
 
 WORKDIR /unleash-proxy
 
